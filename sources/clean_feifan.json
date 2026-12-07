@@ -4,7 +4,7 @@
       "key": "clean_feifan",
       "name": "在线·非凡",
       "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "https://hdsearch-pure.pages.dev/line-cms?key=tvbox2026hd&src=feifan",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

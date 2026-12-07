@@ -4,7 +4,7 @@
       "key": "clean_dzzy",
       "name": "在线·大众",
       "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+      "api": "https://hdsearch-pure.pages.dev/line-cms?key=tvbox2026hd&src=dzzy",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

@@ -4,7 +4,7 @@
       "key": "xigua_hd",
       "name": "在线·西瓜",
       "type": 1,
-      "api": "https://xiguazy.tv/api.php/provide/vod/",
+      "api": "https://hdsearch-pure.pages.dev/line-cms?key=tvbox2026hd&src=xigua",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

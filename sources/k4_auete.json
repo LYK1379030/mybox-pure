@@ -3,9 +3,8 @@
     {
       "key": "k4_auete",
       "name": "4K在线·奥特",
-      "type": 3,
-      "api": "csp_AueteGuard",
-      "ext": "https://auete.com/",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

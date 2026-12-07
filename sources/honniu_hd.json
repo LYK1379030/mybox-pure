@@ -4,7 +4,7 @@
       "key": "honniu_hd",
       "name": "在线·红牛",
       "type": 1,
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "api": "https://hdsearch-pure.pages.dev/line-cms?key=tvbox2026hd&src=honniu",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

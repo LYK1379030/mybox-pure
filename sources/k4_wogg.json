@@ -3,11 +3,8 @@
     {
       "key": "k4_wogg",
       "name": "4K磁力·玩偶",
-      "type": 3,
-      "api": "csp_WoGGGuard",
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      },
+      "type": 1,
+      "api": "https://hdsearch-pure.pages.dev/v6x?key=tvbox2026hd&host=xb6v&quality=4k",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,

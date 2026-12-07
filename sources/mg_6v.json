@@ -3,13 +3,12 @@
     {
       "key": "mg_6v",
       "name": "新6V·磁力",
-      "type": 3,
-      "api": "csp_SixVGuard",
-      "ext": "https://www.xb6v.com/",
+      "type": 1,
+      "api": "https://hdsearch-pure.pages.dev/v6x?key=tvbox2026hd&host=6v520",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "timeout": 3,
+      "timeout": 30,
       "categories": [
         "电影",
         "电视剧",
