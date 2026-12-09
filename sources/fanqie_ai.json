@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "fanqie_ai",
-      "name": "番茄AI漫剧",
+      "name": "番茄AI漫剧·精选",
       "type": 1,
       "api": "https://hdsearch-pure.pages.dev/line-fanqie?key=tvbox2026hd",
       "searchable": 1,
