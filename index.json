@@ -2,7 +2,11 @@
   "wallpaper": "",
   "urls": [
     {
-      "name": "番茄AI漫剧",
+      "name": "AI漫剧·采集",
+      "url": "https://LYK1379030.github.io/mybox-pure/sources/manju_collect.json"
+    },
+    {
+      "name": "番茄AI漫剧·精选",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/fanqie_ai.json"
     },
     {
