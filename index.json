@@ -2,6 +2,10 @@
   "wallpaper": "",
   "urls": [
     {
+      "name": "番茄AI漫剧",
+      "url": "https://LYK1379030.github.io/mybox-pure/sources/fanqie_ai.json"
+    },
+    {
       "name": "在线·大众",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/clean_dzzy.json"
     },
