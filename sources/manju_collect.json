@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {
+      "key": "manju_collect",
+      "name": "AI漫剧·采集",
+      "type": 1,
+      "api": "https://hdsearch-pure.pages.dev/line-manju?key=tvbox2026hd",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "categories": [
+        "漫剧",
+        "AI漫剧",
+        "短剧",
+        "动漫"
+      ],
+      "filterable": 0,
+      "timeout": 30
+    }
+  ]
+}
