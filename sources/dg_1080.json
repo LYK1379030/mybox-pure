@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "dg_1080",
-      "name": "1080P蓝光原盘",
+      "name": "磁力·1080P蓝光（需BT）",
       "type": 1,
       "api": "https://hdsearch-pure.pages.dev/line-dg1080?key=tvbox2026hd",
       "searchable": 1,
