@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "dg_ys",
-      "name": "最新电影原盘",
+      "name": "磁力·最新电影（需BT）",
       "type": 1,
       "api": "https://hdsearch-pure.pages.dev/line-dgys?key=tvbox2026hd",
       "searchable": 1,
