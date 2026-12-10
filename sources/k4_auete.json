@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "k4_auete",
-      "name": "4K在线·奥特",
+      "name": "720P在线·奥特",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "searchable": 1,
