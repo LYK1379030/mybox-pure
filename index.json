@@ -38,15 +38,15 @@
       "url": "https://LYK1379030.github.io/mybox-pure/sources/clean_lzi.json"
     },
     {
-      "name": "4K原盘",
+      "name": "4K磁力·原盘（需BT）",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/dg_4k.json"
     },
     {
-      "name": "1080P蓝光原盘",
+      "name": "磁力·1080P蓝光（需BT）",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/dg_1080.json"
     },
     {
-      "name": "最新电影原盘",
+      "name": "磁力·最新电影（需BT）",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/dg_ys.json"
     },
     {
@@ -66,11 +66,7 @@
       "url": "https://LYK1379030.github.io/mybox-pure/sources/k4_wogg.json"
     },
     {
-      "name": "4K在线·立播",
-      "url": "https://LYK1379030.github.io/mybox-pure/sources/k4_libvio.json"
-    },
-    {
-      "name": "4K在线·奥特",
+      "name": "720P在线·奥特",
       "url": "https://LYK1379030.github.io/mybox-pure/sources/k4_auete.json"
     },
     {
@@ -203,7 +199,7 @@
         {
           "category": 1,
           "name": "http-detect-range-support",
-          "value": "0"
+          "value": "1"
         },
         {
           "category": 1,
@@ -213,7 +209,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     },
@@ -268,7 +264,7 @@
         {
           "category": 1,
           "name": "http-detect-range-support",
-          "value": "0"
+          "value": "1"
         },
         {
           "category": 1,
@@ -278,7 +274,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     }
